@@ -14,3 +14,6 @@ Task: Taxi company usually used in Chicago (Chicago Taxi Dataset)
 
 Week 4: https://www.kaggle.com/schorsi/chicago-taski-part-2
 Task: Mode of payment usually used (Chicago Taxi Dataset)
+
+Week 5: https://www.kaggle.com/schorsi/profitable-customer-segments
+Task: Predict which customer group is worth targeting
