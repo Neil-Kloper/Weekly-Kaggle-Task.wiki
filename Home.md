@@ -18,8 +18,7 @@ Task: Mode of payment usually used (Chicago Taxi Dataset)
 Week 5: https://www.kaggle.com/schorsi/profitable-customer-segments
 Task: Predict which customer group is worth targeting
 
-Week 6: https://www.kaggle.com/schorsi/skin-cancer-with-fastai?scriptVersionId=28770599
+Week 6: https://www.kaggle.com/schorsi/skin-cancer-with-fastai
 Task: Predict Malignant and Benign Skin Moles
-* Due to an error when committing the most recent version of the notebook on Kaggle isn't the best version, see version 2 of the notebook or look for the copy on this github repo
 
 Week 7: Coming soon...
