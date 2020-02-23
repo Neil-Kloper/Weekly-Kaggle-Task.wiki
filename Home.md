@@ -21,4 +21,5 @@ Task: Predict which customer group is worth targeting
 Week 6: https://www.kaggle.com/schorsi/skin-cancer-with-fastai
 Task: Predict Malignant and Benign Skin Moles
 
-Week 7: Coming soon...
+Week 7: https://www.kaggle.com/schorsi/heart-disease-totw
+Task: Predict whether a patient will fall ill and indicate the causes that most affect the disease
