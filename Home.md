@@ -23,3 +23,9 @@ Task: Predict Malignant and Benign Skin Moles
 
 Week 7: https://www.kaggle.com/schorsi/heart-disease-totw
 Task: Predict whether a patient will fall ill and indicate the causes that most affect the disease
+
+Week 8: https://www.kaggle.com/schorsi/brazillian-coin-classifier-progressive-resizing
+Task: Classification task with NN
+
+Week 9: coming soon
+Task: Main cause of accidents
