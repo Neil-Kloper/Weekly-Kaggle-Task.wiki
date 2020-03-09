@@ -27,5 +27,5 @@ Week 7: https://www.kaggle.com/schorsi/heart-disease-totw
 Week 8: https://www.kaggle.com/schorsi/brazillian-coin-classifier-progressive-resizing
 <br />Task: Classification task with NN
 
-Week 9: coming soon
+Week 9: https://www.kaggle.com/schorsi/industrial-safety-totw
 <br />Task: Main cause of accidents
