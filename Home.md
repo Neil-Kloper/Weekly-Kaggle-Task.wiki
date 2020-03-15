@@ -29,3 +29,8 @@ Week 8: https://www.kaggle.com/schorsi/brazillian-coin-classifier-progressive-re
 
 Week 9: https://www.kaggle.com/schorsi/industrial-safety-totw
 <br />Task: Main cause of accidents
+
+Week 10: https://www.kaggle.com/schorsi/never-have-i-ever-totw
+<br />Task: What else do people ages 19-24 who've broken bones have in common with each other?
+<br />+
+<br />Task: What else do people who've both ran a marathon and had braces have in common?
