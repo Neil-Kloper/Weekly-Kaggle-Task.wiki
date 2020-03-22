@@ -34,3 +34,6 @@ Week 10: https://www.kaggle.com/schorsi/never-have-i-ever-totw
 <br />Task: What else do people ages 19-24 who've broken bones have in common with each other?
 <br />+
 <br />Task: What else do people who've both ran a marathon and had braces have in common?
+
+Week 11: https://www.kaggle.com/schorsi/classification-of-alzheimers-95-totw
+<br />Task: Improve accuracy
