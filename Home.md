@@ -38,7 +38,7 @@ Week 10: https://www.kaggle.com/schorsi/never-have-i-ever-totw
 Week 11: https://www.kaggle.com/schorsi/classification-of-alzheimers-95-totw
 <br />Task: Improve accuracy
 
-Week 12: https://www.kaggle.com/schorsi/industrial-safety-totw-part-2?scriptVersionId=31020211
+Week 12: https://www.kaggle.com/schorsi/industrial-safety-totw-part-2
 <br />Task: Third Parties Or Employees?
 <br />+
 <br />Task: Gender mostly involved in accidents?
