@@ -42,3 +42,6 @@ Week 12: https://www.kaggle.com/schorsi/industrial-safety-totw-part-2
 <br />Task: Third Parties Or Employees?
 <br />+
 <br />Task: Gender mostly involved in accidents?
+
+Week 13: https://www.kaggle.com/schorsi/covid-19-polpulations-requiring-ventilators-totw
+<br />Task: Which populations have contracted COVID-19 and require ventilators?
