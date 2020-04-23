@@ -45,3 +45,4 @@ Week 12: https://www.kaggle.com/schorsi/industrial-safety-totw-part-2
 
 Week 13: https://www.kaggle.com/schorsi/covid-19-polpulations-requiring-ventilators-totw
 <br />Task: Which populations have contracted COVID-19 and require ventilators?
+<br />As of 4/22/20 this task was accepted as the leading solution by the Roche Data Science Coalition on Kaggle
