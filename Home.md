@@ -49,3 +49,6 @@ Week 13: https://www.kaggle.com/schorsi/covid-19-polpulations-requiring-ventilat
 
 Week 14: https://www.kaggle.com/schorsi/stress-and-achievement-ml-totw
 <br />Task: Can you predict stress levels or personal achievements with ML?
+
+Week 15: https://www.kaggle.com/schorsi/autonomous-vehicle-disengagement-totw
+,br />Task: Analysis of Disengagement Descriptions
